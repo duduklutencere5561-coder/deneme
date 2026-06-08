@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adın Soyadın · Kişisel Site</title>
+<meta name="description" content="Üniversite ders notları, dosyalar ve küçük projeler.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400&family=Newsreader:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">Ad<span>.</span>Soyad</div>
+    <div class="navlinks">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#dersler">Dersler</a>
+      <a href="#oyun">Oyun</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="hero-deco"></div>
+    <div class="eyebrow">Bilgisayar Mühendisliği · 3. Sınıf</div>
+    <h1>Merhaba, ben <em>Adın Soyadın.</em></h1>
+    <p class="lede">Notlarımı, ders dosyalarımı ve ufak yan projelerimi tek bir yerde topladığım kişisel köşem. Aşağıda hem paylaşımlar hem de mola için minik bir oyun var.</p>
+  </div>
+</header>
+
+<section class="sec" id="hakkimda">
+  <div class="wrap reveal">
+    <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">Hakkımda</h2></div>
+    <div class="about-grid">
+      <div>
+        <p>Bir üniversite öğrencisiyim ve aldığım derslerden çıkardığım notları, özetleri ve kaynakları burada düzenli tutmaya çalışıyorum. Hem kendi tekrarım için hem de aynı dersleri alan arkadaşlarıma faydası olsun diye.</p>
+        <p>Boş vakitlerimde küçük web projeleri yapıyor, algoritma problemleri çözüyorum. Bu sitenin kendisi de o projelerden biri — zamanla yeni bölümler ekleyeceğim.</p>
+      </div>
+      <div class="facts">
+        <div><span class="k">Bölüm</span><span class="v">Bilg. Müh.</span></div>
+        <div><span class="k">Üniversite</span><span class="v">XYZ Üni.</span></div>
+        <div><span class="k">İlgi alanı</span><span class="v">Web / AI</span></div>
+        <div><span class="k">Şehir</span><span class="v">Ankara</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="dersler">
+  <div class="wrap reveal">
+    <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Ders Dosyaları</h2></div>
+    <div class="filters" id="filters">
+      <button class="chip active" data-f="all">Tümü</button>
+      <button class="chip" data-f="mat">Matematik</button>
+      <button class="chip" data-f="prog">Programlama</button>
+      <button class="chip" data-f="fizik">Fizik</button>
+    </div>
+    <div class="courses" id="courses">
+      <div class="card" data-cat="mat">
+        <span class="tag">Matematik</span>
+        <h3>Lineer Cebir</h3>
+        <p>Vektör uzayları, matris işlemleri ve özdeğer konularının özet notları.</p>
+        <div class="meta"><span>PDF · 2.4 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+      <div class="card" data-cat="prog">
+        <span class="tag">Programlama</span>
+        <h3>Veri Yapıları</h3>
+        <p>Ağaçlar, graf algoritmaları ve karmaşıklık analizi çalışma kağıtları.</p>
+        <div class="meta"><span>PDF · 3.1 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+      <div class="card" data-cat="fizik">
+        <span class="tag">Fizik</span>
+        <h3>Elektromanyetizma</h3>
+        <p>Maxwell denklemleri ve devre problemleri çözümlü örnekleri.</p>
+        <div class="meta"><span>PDF · 1.8 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+      <div class="card" data-cat="prog">
+        <span class="tag">Programlama</span>
+        <h3>Web Geliştirme</h3>
+        <p>HTML, CSS ve JavaScript temellerini içeren uygulamalı ders notları.</p>
+        <div class="meta"><span>ZIP · 5.6 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+      <div class="card" data-cat="mat">
+        <span class="tag">Matematik</span>
+        <h3>Diferansiyel Denklemler</h3>
+        <p>Birinci ve ikinci mertebe denklemler, çözüm yöntemleri ve örnekler.</p>
+        <div class="meta"><span>PDF · 2.0 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+      <div class="card" data-cat="fizik">
+        <span class="tag">Fizik</span>
+        <h3>Termodinamik</h3>
+        <p>Yasalar, entropi ve ısı makineleri üzerine kısa formül özeti.</p>
+        <div class="meta"><span>PDF · 1.2 MB</span><a class="dl" href="#">İndir ↓</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="oyun">
+  <div class="wrap reveal">
+    <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Mola · 2048</h2></div>
+    <div class="game-wrap">
+      <div class="board-shell">
+        <div id="board"></div>
+        <div id="tiles"></div>
+      </div>
+      <div class="game-info">
+        <p>Ok tuşlarıyla (ya da telefonda kaydırarak) aynı sayıları birleştir. Hedef <strong>2048</strong> karosuna ulaşmak. Çalışman arasında küçük bir mola!</p>
+        <div class="scorebox">
+          <div class="score"><div class="lbl">Skor</div><div class="num" id="score">0</div></div>
+          <div class="score"><div class="lbl">Rekor</div><div class="num" id="best">0</div></div>
+        </div>
+        <button class="btn" id="newgame">Yeni Oyun</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="iletisim">
+  <div class="wrap reveal">
+    <div class="footer-big">Birlikte çalışalım mı? <a href="mailto:ad@ornek.com">ad@ornek.com</a></div>
+    <div class="social">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Instagram</a>
+    </div>
+    <div class="copy">© 2026 Adın Soyadın · Bu site bir öğrenci projesidir.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
